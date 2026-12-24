@@ -1,0 +1,19 @@
+# Defense in depth only; inspect actual diffs.
+.env
+.env.*
+*.pem
+*.key
+*.p12
+*.pfx
+*.kdbx
+id_rsa*
+id_ed25519*
+*credentials*.json
+*token*.json
+private/
+local-only/
+backups/
+exports/
+logs/
+*.log
+.DS_Store

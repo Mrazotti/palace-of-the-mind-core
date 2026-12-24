@@ -1,0 +1,22 @@
+{
+  "format_version": 1,
+  "template_version": "0.1.0",
+  "source": "https://github.com/Mrazotti/palace-of-the-mind-core",
+  "modules": [
+    {
+      "id": "session-init",
+      "version": "1.0.0",
+      "source_commit": null,
+      "source_path": "core/modules/session-init/SKILL.md",
+      "sha256": "e4be3d9cea3450da22c000b35b46000548b52b53ddc1ce771940565e50b6fb1c"
+    },
+    {
+      "id": "session-end",
+      "version": "1.0.0",
+      "source_commit": null,
+      "source_path": "core/modules/session-end/SKILL.md",
+      "sha256": "80bf00ddbf08b04d74f724ede621337fe83496da501117f424dd0488503b2a72"
+    }
+  ],
+  "note": "Starter modules are included with template; source_commit is unknown until verified against a published release. Update only after owner approval and read-back."
+}

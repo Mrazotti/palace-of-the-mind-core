@@ -1,0 +1,37 @@
+{
+  "format_version": 1,
+  "template_version": "0.1.0",
+  "upstream": "https://github.com/Mrazotti/palace-of-the-mind-core",
+  "modules": [
+    {
+      "id": "session-init",
+      "title": "Session Init",
+      "version": "1.0.0",
+      "files": [
+        {
+          "path": "core/modules/session-init/SKILL.md",
+          "sha256": "e4be3d9cea3450da22c000b35b46000548b52b53ddc1ce771940565e50b6fb1c"
+        }
+      ],
+      "requires": [
+        "read approved memory snapshot"
+      ],
+      "writes": "only with owner authorization"
+    },
+    {
+      "id": "session-end",
+      "title": "Session End",
+      "version": "1.0.0",
+      "files": [
+        {
+          "path": "core/modules/session-end/SKILL.md",
+          "sha256": "80bf00ddbf08b04d74f724ede621337fe83496da501117f424dd0488503b2a72"
+        }
+      ],
+      "requires": [
+        "read approved memory snapshot"
+      ],
+      "writes": "only with owner authorization"
+    }
+  ]
+}
