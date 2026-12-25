@@ -6,7 +6,7 @@
 
 Palace of the Mind (POTM) helps you keep working context, decisions, projects, goals and useful lessons across conversations and models. Your AI assistant reads the relevant part of your memory at the start of a session and proposes verified updates at the end. The memory belongs to you, not to a specific model.
 
-This is the public, empty starter template, not a hosted service, a model, a copy of anyone's personal memory, or a fully automated agent. Release **v0.1.0** is a pilot.
+This is the public, empty starter template, not a hosted service, a model, a copy of anyone's personal memory, or a fully automated agent. Release **v0.2.0** is a pilot.
 
 ## Start in 5 steps
 1. Choose **Use this template → Create a new repository**; choose **Private**. If the template button is unavailable, download the source and create a new private repository from it. Never fork a public repository to store personal memory.
@@ -30,7 +30,7 @@ This is the public, empty starter template, not a hosted service, a model, a cop
 | `.potm/installed.json` | Installed module versions and reviewed source reference |
 | `docs/` | Setup, updates, privacy and compatibility guides |
 
-Current modules: [Session Init](core/modules/session-init/SKILL.md), [Session End](core/modules/session-end/SKILL.md). They are portable Markdown instructions, not executable plugins. A host must actually provide and authorize the required tools.
+Current modules: [Session Init](core/modules/session-init/SKILL.md), [Session End](core/modules/session-end/SKILL.md), [Community Feedback](core/modules/community-feedback/SKILL.md). They are portable Markdown instructions, not executable plugins. A host must actually provide and authorize the required tools.
 
 ## Updates: keep your memory, add capabilities
 
@@ -49,6 +49,8 @@ ChatGPT, Claude, Gemini and any other assistant that can interpret Markdown can 
 The public repository contains only empty starter files. Keep private data out of Issues, pull requests, discussions and public forks. Use an assistant with appropriate permissions; review [the safety rules](core/SAFETY.md).
 
 ## Help improve POTM
+
+Community Feedback can suggest reporting a verified Core problem or a useful improvement. It checks for similar reports when tools allow it and shows a fictional or sanitized draft before you explicitly approve publication to [Issues](https://github.com/Mrazotti/palace-of-the-mind-core/issues/new/choose) or [Discussions](https://github.com/Mrazotti/palace-of-the-mind-core/discussions). You can disable proactive suggestions. If the assistant cannot publish, it provides the draft and link instead. No personal memory is sent upstream.
 
 If the project is useful, a voluntary ⭐ on [the upstream repository](https://github.com/Mrazotti/palace-of-the-mind-core) helps others discover it. Have a suggestion, installation issue or module idea? Open an [issue](https://github.com/Mrazotti/palace-of-the-mind-core/issues/new/choose) with a fictional or sanitized example. No personal memory is needed. Read [CONTRIBUTING](CONTRIBUTING.md).
 

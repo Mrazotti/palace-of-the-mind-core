@@ -19,4 +19,8 @@ The template has a version in VERSION. The catalog lists independent module IDs,
 5. Write via [the memory-write protocol](../core/MEMORY-WRITES.md) in the verified private instance, with an independent backup. Re-read the accepted commit and verify digests. In the installed registry record each module's actual version, upstream commit SHA and source path; do not mark a module updated until verified. A rollback is a new reviewed forward edit, not a force-push.
 6. Tell the owner what changed and how to invoke the feature. Public feedback can cite module ID/version and synthetic examples; never send private context upstream.
 
+### Activating Community Feedback in an existing instance
+
+Installing `community-feedback` does not by itself enable proactive suggestions in an existing instance. The owner can explicitly invoke the approved module by name. To enable suggestions during normal work, separately propose a narrow, owner-approved `AGENTS.md` change pointing to the installed module; preserve all personal rules and allow the owner to disable suggestions. Do not overwrite the bootstrap or any memory file. For a new instance created from v0.2.0, the starter bootstrap already includes this conditional pointer. Approval of the module or bootstrap never authorizes a public post.
+
 For an already customized instance, treat updates as small patches. Other shared rules may evolve separately and require explicit review. Local files are never overwritten automatically.

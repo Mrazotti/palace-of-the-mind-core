@@ -19,4 +19,6 @@ These are suggested onboarding methods, not a claim that every connector or plan
 - Verify the changed file and exact revision in a separate session; then test session init and session end instructions.
 - Do not use real personal data until the workflow and access limits are understood.
 
+Community Feedback needs no additional infrastructure. Public issue search, issue creation, issue comments and Discussions are different capabilities: verify each action on the actual host, account and authorization scope. If an operation is unavailable, provide a draft and link for manual use; never claim publication without a successful result.
+
 A subscription to releases is only a notification channel. Scheduled morning briefings, Telegram, voice and tasks/calendar require separate host/integration configuration, authorization and testing. This repository triggers none of them.

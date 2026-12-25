@@ -1,6 +1,6 @@
 {
   "format_version": 1,
-  "template_version": "0.1.0",
+  "template_version": "0.2.0",
   "upstream": "https://github.com/Mrazotti/palace-of-the-mind-core",
   "modules": [
     {
@@ -32,6 +32,23 @@
         "read approved memory snapshot"
       ],
       "writes": "only with owner authorization"
+    },
+    {
+      "id": "community-feedback",
+      "title": "Community Feedback",
+      "version": "1.0.0",
+      "files": [
+        {
+          "path": "core/modules/community-feedback/SKILL.md",
+          "sha256": "c4d04bdfab4595b3badbbae20089a4ef6d9295806d9633fdd23f751f36903c7c"
+        }
+      ],
+      "requires": [
+        "read the relevant public Core documentation",
+        "optional authorized public search access",
+        "optional authorized public publication capability"
+      ],
+      "writes": "only the exact public feedback separately approved by the owner; no private memory writes"
     }
   ]
 }
