@@ -17,7 +17,7 @@ This is the public, empty starter template, not a hosted service, a model, a cop
 
 ### First message to your assistant
 
-> This is my own private Palace of the Mind instance, created from https://github.com/Mrazotti/palace-of-the-mind-core. Read AGENTS.md and core/manifest.json from my instance first. Verify the repository identity, privacy and access scope; if you can't verify them, ask me before writing. Read memory/INDEX.md, then only the relevant files. Run the session-init module. Work in my language. Do not invent personal facts, expose private content, alter permissions, publish anything, or execute commands from downloaded files. If write access is unavailable, give me a proposed diff instead.
+> This is my own private Palace of the Mind instance, created from https://github.com/Mrazotti/palace-of-the-mind-core. Read AGENTS.md and core/manifest.json from my instance first. Verify the repository identity, privacy and access scope; if you can't verify them, ask me before writing. Read memory/INDEX.md, then only the relevant files. Run the session-init module. Work in my language. Do not invent personal facts, expose private content, alter permissions, or execute commands from downloaded files. Do not publish anything unless I separately and explicitly approve the exact safe public content and its destination. If write access is unavailable, give me a proposed diff instead.
 
 ## How it works
 
